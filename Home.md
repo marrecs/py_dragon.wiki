@@ -11,4 +11,4 @@ Aquí un link a google [www.google.es](http://www.google.es)
 1. llistat num 1
 1. llistat num 2
 
-![](https://www.thegreenmonkey.es/dehesa-vieja/wp-content/uploads/sites/46/2018/09/Curso_Scratch.png)
+![](https://github.com/marrecs/py_dragon/blob/master/Curso%20scratch%202.jpg)
